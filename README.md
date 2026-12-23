@@ -1,17 +1,17 @@
 <div align="center">
   <h1>Antonio Sabbatella</h1>
-  <h3>MSc Data Science (110L/110) | AI Research Engineer</h3>
+  <h3>AI / ML Engineer | MSc Data Science (110L/110)</h3>
 
   <p>
-    Specializing in <b>Bayesian Optimization</b>, <b>Multi-Agent Systems</b>, and <b>Efficient LLM Architectures</b>.
+    I build and evaluate <b>LLM systems</b>: agents, RAG and document pipelines, post-training and model serving.
     <br>
-    Bridging the gap between theoretical research and production-grade engineering.
+    <a href="https://antoniosabbatellauni.github.io">antoniosabbatellauni.github.io</a>
   </p>
 
   <a href="https://www.linkedin.com/in/AntonioSabbatella">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:antonio.sabbatella.project@gmail.com">
+  <a href="mailto:antonio.sabbatella.work@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://scholar.google.com/citations?user=2OhpFQsAAAAJ&hl=en">
@@ -55,6 +55,8 @@ I focus on **reducing computational overhead** and **automating complex reasonin
 
 | Project | Domain | Impact |
 | :--- | :--- | :--- |
+| **[tiny-eyes-rl](https://github.com/AntonioSabbatellaUni/tiny-eyes-rl)** | **RL / Web Agents** | Trains **Qwen3.5-0.8B with GRPO** to use a web browser. First version: held-out success from **125/300 to 210/300** after 40 updates. |
+| **looped-qwen** (on hold, private repo) | **LLM Architecture** | Small adapters that let a frozen **Qwen4-35B-A3B** run its middle layers more than once per token. Builds on the open-source loopedqwen projects. |
 | **[LUDUS](https://github.com/AntonioSabbatellaUni/LUDUS)** | **Deep Learning / Kernels** | Implementation of **DeepSeek Sparse Attention** for Qwen models. Reduces complexity to $O(N \cdot K)$. Optimized for consumer hardware (T4). |
 | **[MALBO](https://github.com/AntonioSabbatellaUni/LLM-Multi-Agent-Optimization-Framework)** | **Multi-Agent / Bayesian Opt** | **Pareto-Efficient Multi-Agent Optimization.** Finds optimal trade-offs between Cost and Performance for agent teams using Multi-Objective Bayesian Optimization. Features a **custom fork of `smolagents`** for heterogeneous LLM swapping. |
 | **[StudyWithWisp](https://www.studywithwisp.me)** | **Full Stack AI / SaaS** | AI Platform for student prep (Flashcards/Simulations). Built with **Next.js & Python on GCP**. Scalable RAG pipeline with Prisma. (Private Repo) |
@@ -64,14 +66,16 @@ I focus on **reducing computational overhead** and **automating complex reasonin
 
 ### 📄 Selected Publications
 
-* **[High Impact] Prompt optimization in large language models**
+**132 citations, h-index 5** ([Google Scholar](https://scholar.google.com/citations?user=2OhpFQsAAAAJ&hl=en), December 2026)
+
+* **Prompt optimization in large language models**
   *A. Sabbatella, A. Ponti, I. Giordani, A. Candelieri, F. Archetti (2024)*
   <br>
   *Mathematics 12 (6), 929*
   <br>
-  Seminal work on Bayesian strategies for prompt engineering. Cited by **50+ researchers**.
+  Bayesian strategies for prompt optimization.
   <br>
-  [![Citations](https://img.shields.io/badge/Citations-52-brightgreen?style=flat-square)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2OhpFQsAAAAJ&citation_for_view=2OhpFQsAAAAJ:u5HHmVD_uO8C)
+  [![Citations](https://img.shields.io/badge/Citations-89-brightgreen?style=flat-square)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2OhpFQsAAAAJ&citation_for_view=2OhpFQsAAAAJ:u5HHmVD_uO8C)
   [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fmath12060929-blue?style=flat-square)](https://doi.org/10.3390/math12060929)
 
 * **MALBO: Optimizing LLM-Based Multi-Agent Teams via Multi-Objective Bayesian Optimization**
@@ -100,4 +104,13 @@ I focus on **reducing computational overhead** and **automating complex reasonin
   <br>
   Advanced combinatorial optimization using multi-source information fusion.
   <br>
-  [![Citations](https://img.shields.io/badge/Citations-8-green?style=flat-square)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2OhpFQsAAAAJ&citation_for_view=2OhpFQsAAAAJ:9ZlFYXVOiuMC)
+  [![Citations](https://img.shields.io/badge/Citations-14-green?style=flat-square)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2OhpFQsAAAAJ&citation_for_view=2OhpFQsAAAAJ:9ZlFYXVOiuMC)
+
+* **A Bayesian Approach for Prompt Optimization in LLMs**
+  *A. Sabbatella, A. Ponti, et al. (2024)*
+  <br>
+  *Learning and Intelligent Optimization (LION)*
+  <br>
+  Prompt optimization as a combinatorial Bayesian Optimization problem.
+  <br>
+  [![DOI](https://img.shields.io/badge/DOI-10.1007%2F978--3--031--75623--8__28-blue?style=flat-square)](https://doi.org/10.1007/978-3-031-75623-8_28)
